@@ -23,6 +23,6 @@ https://github.com/gokcehan/lf/tree/master/etc
 Make sure the following things are true:
 
 - You put `set icons` into your `lfrc`.
-- You are using [nerd font](https://www.nerdfonts.com) and your terminal supports it (not needed when using emojis or 'normal' characters)
+- You are using a [nerd font](https://www.nerdfonts.com) and your terminal supports it (not needed when using emojis or 'normal' characters)
 
 **Tip:** When using custom icons, make sure to put slashes (`/`) after directory names (even on `Windows`).
